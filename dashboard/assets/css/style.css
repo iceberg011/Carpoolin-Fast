@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f8f9fa;
+  color: #344767;
+}
+
+.sidebar {
+  transform: translateX(15px);
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 250px;
+  height: 90vh;
+  background: rgb(255,255,255);
+  background: linear-gradient(186deg, rgb(41, 41, 51) 15%, rgba(0,0,0,1) 100%);
+  border-radius: 12px;
+  box-shadow: 0 20px 27px 0 rgba(0, 0, 0, 0.05);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header img {
+  height: 100%;
+  width:80%;
+  transform: translateX(-0.5%) translateY(-40%);
+  top:0;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+}
+
+.nav-list li {
+  margin-bottom: 8px;
+}
+
+.nav-list li a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #67748e;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.nav-list li a .icon {
+  display: inline-block;
+  margin-right: 12px;
+  font-size: 18px;
+  color: #8392ab;
+  min-width: 24px;
+  text-align: center;
+}
+
+.nav-list li a.active,
+.nav-list li a:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: #344767;
+  font-weight: 500;
+}
+
+.nav-list li a.active .icon,
+.nav-list li a:hover .icon {
+  color: #344767;
+}
+
+.main-content {
+  margin-left: 270px;
+  padding: 32px;
+}
+
+.iframe-container {
+  width: 100%;
+  height: calc(100vh - 100px);
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background: #fff;
+}
+
+.hidden {
+  display: none;
+}
+
+.iframe-wrapper {
+  width: 100%;
+  height: calc(100vh - 100px);
+}

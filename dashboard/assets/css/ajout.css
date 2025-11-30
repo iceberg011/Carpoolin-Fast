@@ -1,0 +1,35 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    display: flex;
+    height: 100vh;
+  }
+
+
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  input, select {
+    margin: 8px 0;
+    padding: 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+
+
+  .btn {
+    background-color: #ccc;
+    border: none;
+    padding: 12px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 12px;
+  }

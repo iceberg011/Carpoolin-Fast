@@ -1,0 +1,673 @@
+2025-05-04 22:29:06,255 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:29:06,435 - INFO - Model trained successfully
+2025-05-04 22:29:06,455 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.176:5000
+2025-05-04 22:29:06,455 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-04 22:30:38,277 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:30:38,466 - INFO - Model trained successfully
+2025-05-04 22:30:38,477 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.176:5000
+2025-05-04 22:30:38,478 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-04 22:31:53,958 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:31:54,163 - INFO - Model trained successfully
+2025-05-04 22:31:54,163 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 22:31:54,186 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 22:31:54,187 - INFO - 127.0.0.1 - - [04/May/2025 22:31:54] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:32:14,549 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:32:14,762 - INFO - Model trained successfully
+2025-05-04 22:32:14,763 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 22:32:14,788 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 22:32:14,788 - INFO - 127.0.0.1 - - [04/May/2025 22:32:14] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:37:06,703 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:37:06,968 - INFO - Model trained successfully
+2025-05-04 22:37:06,969 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 22:37:06,999 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 22:37:06,999 - INFO - 127.0.0.1 - - [04/May/2025 22:37:06] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:37:12,197 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:37:12,454 - INFO - Model trained successfully
+2025-05-04 22:37:12,455 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 22:37:12,483 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 22:37:12,484 - INFO - 127.0.0.1 - - [04/May/2025 22:37:12] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:37:23,314 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:37:23,520 - INFO - Model trained successfully
+2025-05-04 22:37:23,520 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 22:37:23,543 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 22:37:23,544 - INFO - 127.0.0.1 - - [04/May/2025 22:37:23] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:38:35,609 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:38:35,893 - INFO - Model trained successfully
+2025-05-04 22:38:35,894 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 22:38:35,921 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 22:38:35,922 - INFO - 127.0.0.1 - - [04/May/2025 22:38:35] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:38:38,629 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:38:38,843 - INFO - Model trained successfully
+2025-05-04 22:38:38,844 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 22:38:38,867 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 22:38:38,868 - INFO - 127.0.0.1 - - [04/May/2025 22:38:38] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:38:45,166 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:38:45,431 - INFO - Model trained successfully
+2025-05-04 22:38:45,432 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 22:38:45,463 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 22:38:45,463 - INFO - 127.0.0.1 - - [04/May/2025 22:38:45] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:39:55,164 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:39:55,384 - INFO - Model trained successfully
+2025-05-04 22:39:55,384 - INFO - Received features for idUser=4: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-04 22:39:55,409 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.04515190451657003}
+2025-05-04 22:39:55,409 - INFO - 127.0.0.1 - - [04/May/2025 22:39:55] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:43:12,972 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:43:13,252 - INFO - Model trained successfully
+2025-05-04 22:43:13,253 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 22:43:13,280 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 22:43:13,280 - INFO - 127.0.0.1 - - [04/May/2025 22:43:13] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:43:17,211 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:43:17,471 - INFO - Model trained successfully
+2025-05-04 22:43:17,472 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 22:43:17,502 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 22:43:17,502 - INFO - 127.0.0.1 - - [04/May/2025 22:43:17] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:43:55,916 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:43:56,127 - INFO - Model trained successfully
+2025-05-04 22:43:56,127 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 22:43:56,150 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 22:43:56,151 - INFO - 127.0.0.1 - - [04/May/2025 22:43:56] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:44:06,622 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:44:06,832 - INFO - Model trained successfully
+2025-05-04 22:44:06,833 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 22:44:06,857 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 22:44:06,857 - INFO - 127.0.0.1 - - [04/May/2025 22:44:06] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 22:44:11,328 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 22:44:11,534 - INFO - Model trained successfully
+2025-05-04 22:44:11,535 - INFO - Received features for idUser=3: {'promotion_count': '2', 'avg_interval_minutes': '0.0000', 'total_points_spent': '400'}
+2025-05-04 22:44:11,557 - INFO - Prediction for idUser=3: {'idUser': '3', 'is_anomaly': 1, 'anomaly_score': 0.1202233362340056}
+2025-05-04 22:44:11,557 - INFO - 127.0.0.1 - - [04/May/2025 22:44:11] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:10:51,705 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:10:51,940 - INFO - Model trained successfully
+2025-05-04 23:10:51,941 - INFO - Received features for idUser=3: {'promotion_count': '2', 'avg_interval_minutes': '0.0000', 'total_points_spent': '400'}
+2025-05-04 23:10:51,965 - INFO - Prediction for idUser=3: {'idUser': '3', 'is_anomaly': 1, 'anomaly_score': 0.1202233362340056}
+2025-05-04 23:10:51,965 - INFO - 127.0.0.1 - - [04/May/2025 23:10:51] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:10:56,375 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:10:56,582 - INFO - Model trained successfully
+2025-05-04 23:10:56,582 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:10:56,605 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:10:56,606 - INFO - 127.0.0.1 - - [04/May/2025 23:10:56] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:11:30,013 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:11:30,207 - INFO - Model trained successfully
+2025-05-04 23:11:30,207 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:11:30,232 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:11:30,233 - INFO - 127.0.0.1 - - [04/May/2025 23:11:30] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:11:32,679 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:11:32,895 - INFO - Model trained successfully
+2025-05-04 23:11:32,896 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:11:32,919 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:11:32,920 - INFO - 127.0.0.1 - - [04/May/2025 23:11:32] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:16:36,573 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:16:36,771 - INFO - Model trained successfully
+2025-05-04 23:16:36,772 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:16:36,794 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:16:36,795 - INFO - 127.0.0.1 - - [04/May/2025 23:16:36] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:16:39,436 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:16:39,648 - INFO - Model trained successfully
+2025-05-04 23:16:39,648 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:16:39,673 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:16:39,673 - INFO - 127.0.0.1 - - [04/May/2025 23:16:39] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:16:44,948 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:16:45,148 - INFO - Model trained successfully
+2025-05-04 23:16:45,149 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:16:45,170 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:16:45,171 - INFO - 127.0.0.1 - - [04/May/2025 23:16:45] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:17:51,279 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:17:51,490 - INFO - Model trained successfully
+2025-05-04 23:17:51,490 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:17:51,514 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:17:51,515 - INFO - 127.0.0.1 - - [04/May/2025 23:17:51] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:19:30,433 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:19:30,658 - INFO - Model trained successfully
+2025-05-04 23:19:30,659 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:19:30,686 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:19:30,686 - INFO - 127.0.0.1 - - [04/May/2025 23:19:30] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:19:35,220 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:19:35,452 - INFO - Model trained successfully
+2025-05-04 23:19:35,453 - INFO - Received features for idUser=3: {'promotion_count': '2', 'avg_interval_minutes': '0.0000', 'total_points_spent': '400'}
+2025-05-04 23:19:35,476 - INFO - Prediction for idUser=3: {'idUser': '3', 'is_anomaly': 1, 'anomaly_score': 0.1202233362340056}
+2025-05-04 23:19:35,476 - INFO - 127.0.0.1 - - [04/May/2025 23:19:35] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:21:08,160 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:21:08,367 - INFO - Model trained successfully
+2025-05-04 23:21:08,368 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:21:08,389 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:21:08,390 - INFO - 127.0.0.1 - - [04/May/2025 23:21:08] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:21:11,497 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:21:11,708 - INFO - Model trained successfully
+2025-05-04 23:21:11,709 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:21:11,732 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:21:11,732 - INFO - 127.0.0.1 - - [04/May/2025 23:21:11] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:23:08,625 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:23:08,827 - INFO - Model trained successfully
+2025-05-04 23:23:08,828 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:23:08,883 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:23:08,884 - INFO - 127.0.0.1 - - [04/May/2025 23:23:08] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:23:11,728 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:23:11,942 - INFO - Model trained successfully
+2025-05-04 23:23:11,943 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:23:11,967 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:23:11,967 - INFO - 127.0.0.1 - - [04/May/2025 23:23:11] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:23:14,084 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:23:14,295 - INFO - Model trained successfully
+2025-05-04 23:23:14,296 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:23:14,318 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:23:14,318 - INFO - 127.0.0.1 - - [04/May/2025 23:23:14] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:23:16,844 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:23:17,058 - INFO - Model trained successfully
+2025-05-04 23:23:17,059 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:23:17,081 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:23:17,081 - INFO - 127.0.0.1 - - [04/May/2025 23:23:17] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:23:57,505 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:23:57,717 - INFO - Model trained successfully
+2025-05-04 23:23:57,717 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:23:57,741 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:23:57,741 - INFO - 127.0.0.1 - - [04/May/2025 23:23:57] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:24:01,992 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:24:02,194 - INFO - Model trained successfully
+2025-05-04 23:24:02,195 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:24:02,218 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:24:02,218 - INFO - 127.0.0.1 - - [04/May/2025 23:24:02] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:24:04,354 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:24:04,562 - INFO - Model trained successfully
+2025-05-04 23:24:04,563 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:24:04,586 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:24:04,586 - INFO - 127.0.0.1 - - [04/May/2025 23:24:04] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:24:06,725 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:24:06,936 - INFO - Model trained successfully
+2025-05-04 23:24:06,937 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:24:06,964 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:24:06,965 - INFO - 127.0.0.1 - - [04/May/2025 23:24:06] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:32:10,872 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:32:11,076 - INFO - Model trained successfully
+2025-05-04 23:32:11,076 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:32:11,100 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:32:11,101 - INFO - 127.0.0.1 - - [04/May/2025 23:32:11] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:32:13,799 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:32:14,012 - INFO - Model trained successfully
+2025-05-04 23:32:14,013 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:32:14,041 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:32:14,041 - INFO - 127.0.0.1 - - [04/May/2025 23:32:14] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:32:16,414 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:32:16,640 - INFO - Model trained successfully
+2025-05-04 23:32:16,640 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:32:16,665 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:32:16,666 - INFO - 127.0.0.1 - - [04/May/2025 23:32:16] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:37:38,839 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:37:39,040 - INFO - Model trained successfully
+2025-05-04 23:37:39,041 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:37:39,068 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:37:39,068 - INFO - 127.0.0.1 - - [04/May/2025 23:37:39] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:37:50,133 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:37:50,340 - INFO - Model trained successfully
+2025-05-04 23:37:50,340 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:37:50,364 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:37:50,364 - INFO - 127.0.0.1 - - [04/May/2025 23:37:50] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:37:52,593 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:37:52,805 - INFO - Model trained successfully
+2025-05-04 23:37:52,805 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:37:52,829 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:37:52,829 - INFO - 127.0.0.1 - - [04/May/2025 23:37:52] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:39:03,745 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:39:03,950 - INFO - Model trained successfully
+2025-05-04 23:39:03,951 - INFO - Received features for idUser=3: {'promotion_count': '2', 'avg_interval_minutes': '0.0000', 'total_points_spent': '400'}
+2025-05-04 23:39:03,974 - INFO - Prediction for idUser=3: {'idUser': '3', 'is_anomaly': 1, 'anomaly_score': 0.1202233362340056}
+2025-05-04 23:39:03,974 - INFO - 127.0.0.1 - - [04/May/2025 23:39:03] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:47:56,047 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:47:56,266 - INFO - Model trained successfully
+2025-05-04 23:47:56,266 - INFO - Received features for idUser=3: {'promotion_count': '2', 'avg_interval_minutes': '0.0000', 'total_points_spent': '400'}
+2025-05-04 23:47:56,289 - INFO - Prediction for idUser=3: {'idUser': '3', 'is_anomaly': 1, 'anomaly_score': 0.1202233362340056}
+2025-05-04 23:47:56,289 - INFO - 127.0.0.1 - - [04/May/2025 23:47:56] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:48:02,886 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:48:03,095 - INFO - Model trained successfully
+2025-05-04 23:48:03,096 - INFO - Received features for idUser=6: {'promotion_count': '9', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1700'}
+2025-05-04 23:48:03,120 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': -1, 'anomaly_score': -5.824927340852826e-05}
+2025-05-04 23:48:03,121 - INFO - 127.0.0.1 - - [04/May/2025 23:48:03] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:48:11,902 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:48:12,111 - INFO - Model trained successfully
+2025-05-04 23:48:12,112 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:48:12,136 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:48:12,136 - INFO - 127.0.0.1 - - [04/May/2025 23:48:12] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:48:39,868 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:48:40,070 - INFO - Model trained successfully
+2025-05-04 23:48:40,070 - INFO - Received features for idUser=1: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '200'}
+2025-05-04 23:48:40,092 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.029066387430861984}
+2025-05-04 23:48:40,093 - INFO - 127.0.0.1 - - [04/May/2025 23:48:40] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:49:01,861 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:49:02,070 - INFO - Model trained successfully
+2025-05-04 23:49:02,070 - INFO - Received features for idUser=4: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-04 23:49:02,093 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.04515190451657003}
+2025-05-04 23:49:02,094 - INFO - 127.0.0.1 - - [04/May/2025 23:49:02] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:49:09,212 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:49:09,427 - INFO - Model trained successfully
+2025-05-04 23:49:09,428 - INFO - Received features for idUser=4: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-04 23:49:09,450 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.04515190451657003}
+2025-05-04 23:49:09,451 - INFO - 127.0.0.1 - - [04/May/2025 23:49:09] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:49:21,646 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 4, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('300')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:49:21,863 - INFO - Model trained successfully
+2025-05-04 23:49:21,864 - INFO - Received features for idUser=4: {'promotion_count': '1', 'avg_interval_minutes': '9999.0000', 'total_points_spent': '300'}
+2025-05-04 23:49:21,889 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.19429209787814933}
+2025-05-04 23:49:21,889 - INFO - 127.0.0.1 - - [04/May/2025 23:49:21] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:49:27,390 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 4, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('600')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:49:27,592 - INFO - Model trained successfully
+2025-05-04 23:49:27,593 - INFO - Received features for idUser=4: {'promotion_count': '2', 'avg_interval_minutes': '0.0000', 'total_points_spent': '600'}
+2025-05-04 23:49:27,617 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.22661130494088055}
+2025-05-04 23:49:27,617 - INFO - 127.0.0.1 - - [04/May/2025 23:49:27] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:51:16,599 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 4, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('600')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:51:16,831 - INFO - Model trained successfully
+2025-05-04 23:51:16,831 - INFO - Received features for idUser=4: {'promotion_count': '2', 'avg_interval_minutes': '0.0000', 'total_points_spent': '600'}
+2025-05-04 23:51:16,854 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.22661130494088055}
+2025-05-04 23:51:16,855 - INFO - 127.0.0.1 - - [04/May/2025 23:51:16] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:51:20,709 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 4, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('600')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:51:20,944 - INFO - Model trained successfully
+2025-05-04 23:51:20,945 - INFO - Received features for idUser=4: {'promotion_count': '2', 'avg_interval_minutes': '0.0000', 'total_points_spent': '600'}
+2025-05-04 23:51:20,970 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.22661130494088055}
+2025-05-04 23:51:20,970 - INFO - 127.0.0.1 - - [04/May/2025 23:51:20] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:51:45,010 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 4, 'promotion_count': 3, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('750')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:51:45,222 - INFO - Model trained successfully
+2025-05-04 23:51:45,223 - INFO - Received features for idUser=4: {'promotion_count': '3', 'avg_interval_minutes': '0.0000', 'total_points_spent': '750'}
+2025-05-04 23:51:45,244 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.16690255170273244}
+2025-05-04 23:51:45,245 - INFO - 127.0.0.1 - - [04/May/2025 23:51:45] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:51:53,018 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 4, 'promotion_count': 3, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('750')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:51:53,238 - INFO - Model trained successfully
+2025-05-04 23:51:53,239 - INFO - Received features for idUser=4: {'promotion_count': '3', 'avg_interval_minutes': '0.0000', 'total_points_spent': '750'}
+2025-05-04 23:51:53,261 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.16690255170273244}
+2025-05-04 23:51:53,261 - INFO - 127.0.0.1 - - [04/May/2025 23:51:53] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-04 23:52:02,871 - INFO - Data fetched for training: [{'idUser': 1, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 4, 'promotion_count': 4, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('950')}, {'idUser': 6, 'promotion_count': 9, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1700')}]
+2025-05-04 23:52:03,102 - INFO - Model trained successfully
+2025-05-04 23:52:03,103 - INFO - Received features for idUser=4: {'promotion_count': '4', 'avg_interval_minutes': '0.0000', 'total_points_spent': '950'}
+2025-05-04 23:52:03,127 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.13819476359483296}
+2025-05-04 23:52:03,127 - INFO - 127.0.0.1 - - [04/May/2025 23:52:03] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:00:07,182 - INFO - Data fetched for training: []
+2025-05-05 00:00:07,183 - WARNING - No data available for training
+2025-05-05 00:00:07,183 - ERROR - Model not trained due to lack of data
+2025-05-05 00:00:07,183 - INFO - 127.0.0.1 - - [05/May/2025 00:00:07] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:00:09,786 - INFO - Data fetched for training: []
+2025-05-05 00:00:09,786 - WARNING - No data available for training
+2025-05-05 00:00:09,786 - ERROR - Model not trained due to lack of data
+2025-05-05 00:00:09,787 - INFO - 127.0.0.1 - - [05/May/2025 00:00:09] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:00:20,105 - INFO - Data fetched for training: []
+2025-05-05 00:00:20,105 - WARNING - No data available for training
+2025-05-05 00:00:20,105 - ERROR - Model not trained due to lack of data
+2025-05-05 00:00:20,105 - INFO - 127.0.0.1 - - [05/May/2025 00:00:20] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:00:21,941 - INFO - Data fetched for training: []
+2025-05-05 00:00:21,942 - WARNING - No data available for training
+2025-05-05 00:00:21,942 - ERROR - Model not trained due to lack of data
+2025-05-05 00:00:21,942 - INFO - 127.0.0.1 - - [05/May/2025 00:00:21] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:00:25,504 - INFO - Data fetched for training: []
+2025-05-05 00:00:25,504 - WARNING - No data available for training
+2025-05-05 00:00:25,504 - ERROR - Model not trained due to lack of data
+2025-05-05 00:00:25,504 - INFO - 127.0.0.1 - - [05/May/2025 00:00:25] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:00:42,053 - INFO - Data fetched for training: []
+2025-05-05 00:00:42,053 - WARNING - No data available for training
+2025-05-05 00:00:42,054 - ERROR - Model not trained due to lack of data
+2025-05-05 00:00:42,054 - INFO - 127.0.0.1 - - [05/May/2025 00:00:42] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:00:46,241 - INFO - Data fetched for training: []
+2025-05-05 00:00:46,241 - WARNING - No data available for training
+2025-05-05 00:00:46,241 - ERROR - Model not trained due to lack of data
+2025-05-05 00:00:46,241 - INFO - 127.0.0.1 - - [05/May/2025 00:00:46] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:10:16,258 - INFO - Data fetched for training: []
+2025-05-05 00:10:16,258 - WARNING - No data available for training
+2025-05-05 00:10:16,259 - ERROR - Model not trained due to lack of data
+2025-05-05 00:10:16,259 - INFO - 127.0.0.1 - - [05/May/2025 00:10:16] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:10:18,069 - INFO - Data fetched for training: []
+2025-05-05 00:10:18,069 - WARNING - No data available for training
+2025-05-05 00:10:18,069 - ERROR - Model not trained due to lack of data
+2025-05-05 00:10:18,069 - INFO - 127.0.0.1 - - [05/May/2025 00:10:18] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:10:20,627 - INFO - Data fetched for training: []
+2025-05-05 00:10:20,628 - WARNING - No data available for training
+2025-05-05 00:10:20,628 - ERROR - Model not trained due to lack of data
+2025-05-05 00:10:20,628 - INFO - 127.0.0.1 - - [05/May/2025 00:10:20] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:11:36,165 - INFO - Data fetched for training: []
+2025-05-05 00:11:36,165 - WARNING - No data available for training
+2025-05-05 00:11:36,165 - ERROR - Model not trained due to lack of data
+2025-05-05 00:11:36,165 - INFO - 127.0.0.1 - - [05/May/2025 00:11:36] "[35m[1mPOST /detect_anomaly HTTP/1.1[0m" 500 -
+2025-05-05 00:14:49,442 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:14:49,653 - INFO - Model trained successfully
+2025-05-05 00:14:49,653 - INFO - Received features for idUser=1: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:14:49,679 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:14:49,679 - INFO - 127.0.0.1 - - [05/May/2025 00:14:49] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:14:51,530 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:14:51,775 - INFO - Model trained successfully
+2025-05-05 00:14:51,776 - INFO - Received features for idUser=7: {'promotion_count': '5', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1000'}
+2025-05-05 00:14:51,803 - INFO - Prediction for idUser=7: {'idUser': '7', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:14:51,804 - INFO - 127.0.0.1 - - [05/May/2025 00:14:51] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:14:57,145 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:14:57,431 - INFO - Model trained successfully
+2025-05-05 00:14:57,432 - INFO - Received features for idUser=7: {'promotion_count': '5', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1000'}
+2025-05-05 00:14:57,466 - INFO - Prediction for idUser=7: {'idUser': '7', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:14:57,466 - INFO - 127.0.0.1 - - [05/May/2025 00:14:57] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:22:56,682 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:22:56,932 - INFO - Model trained successfully
+2025-05-05 00:22:56,933 - INFO - Received features for idUser=7: {'promotion_count': '5', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1000'}
+2025-05-05 00:22:56,967 - INFO - Prediction for idUser=7: {'idUser': '7', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:22:56,967 - INFO - 127.0.0.1 - - [05/May/2025 00:22:56] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:22:59,729 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:22:59,935 - INFO - Model trained successfully
+2025-05-05 00:22:59,936 - INFO - Received features for idUser=6: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:22:59,958 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:22:59,959 - INFO - 127.0.0.1 - - [05/May/2025 00:22:59] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:23:04,294 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:23:04,497 - INFO - Model trained successfully
+2025-05-05 00:23:04,497 - INFO - Received features for idUser=4: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:23:04,519 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:23:04,519 - INFO - 127.0.0.1 - - [05/May/2025 00:23:04] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:28:17,025 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:28:17,265 - INFO - Model trained successfully
+2025-05-05 00:28:17,266 - INFO - Received features for idUser=4: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:28:17,293 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:28:17,294 - INFO - 127.0.0.1 - - [05/May/2025 00:28:17] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:28:19,941 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:28:20,188 - INFO - Model trained successfully
+2025-05-05 00:28:20,189 - INFO - Received features for idUser=6: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:28:20,222 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:28:20,222 - INFO - 127.0.0.1 - - [05/May/2025 00:28:20] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:28:23,741 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:28:23,948 - INFO - Model trained successfully
+2025-05-05 00:28:23,949 - INFO - Received features for idUser=4: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:28:23,971 - INFO - Prediction for idUser=4: {'idUser': '4', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:28:23,971 - INFO - 127.0.0.1 - - [05/May/2025 00:28:23] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:28:34,522 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:28:34,733 - INFO - Model trained successfully
+2025-05-05 00:28:34,734 - INFO - Received features for idUser=7: {'promotion_count': '5', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1000'}
+2025-05-05 00:28:34,755 - INFO - Prediction for idUser=7: {'idUser': '7', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:28:34,756 - INFO - 127.0.0.1 - - [05/May/2025 00:28:34] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:28:54,785 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:28:54,999 - INFO - Model trained successfully
+2025-05-05 00:28:55,000 - INFO - Received features for idUser=7: {'promotion_count': '5', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1000'}
+2025-05-05 00:28:55,022 - INFO - Prediction for idUser=7: {'idUser': '7', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:28:55,023 - INFO - 127.0.0.1 - - [05/May/2025 00:28:55] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:31:26,765 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:31:27,043 - INFO - Model trained successfully
+2025-05-05 00:31:27,044 - INFO - Received features for idUser=7: {'promotion_count': '5', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1000'}
+2025-05-05 00:31:27,077 - INFO - Prediction for idUser=7: {'idUser': '7', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:31:27,078 - INFO - 127.0.0.1 - - [05/May/2025 00:31:27] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:31:31,899 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:31:32,156 - INFO - Model trained successfully
+2025-05-05 00:31:32,156 - INFO - Received features for idUser=6: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:31:32,182 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:31:32,183 - INFO - 127.0.0.1 - - [05/May/2025 00:31:32] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:31:42,212 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:31:42,421 - INFO - Model trained successfully
+2025-05-05 00:31:42,422 - INFO - Received features for idUser=7: {'promotion_count': '5', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1000'}
+2025-05-05 00:31:42,444 - INFO - Prediction for idUser=7: {'idUser': '7', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:31:42,445 - INFO - 127.0.0.1 - - [05/May/2025 00:31:42] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:32:26,173 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:32:26,389 - INFO - Model trained successfully
+2025-05-05 00:32:26,390 - INFO - Received features for idUser=6: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:32:26,413 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:32:26,413 - INFO - 127.0.0.1 - - [05/May/2025 00:32:26] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:37:22,010 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:37:22,224 - INFO - Model trained successfully
+2025-05-05 00:37:22,225 - INFO - Received features for idUser=6: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:37:22,249 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:37:22,250 - INFO - 127.0.0.1 - - [05/May/2025 00:37:22] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:37:30,663 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:37:30,873 - INFO - Model trained successfully
+2025-05-05 00:37:30,873 - INFO - Received features for idUser=6: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:37:30,897 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:37:30,898 - INFO - 127.0.0.1 - - [05/May/2025 00:37:30] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:37:42,019 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:37:42,221 - INFO - Model trained successfully
+2025-05-05 00:37:42,222 - INFO - Received features for idUser=7: {'promotion_count': '5', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1000'}
+2025-05-05 00:37:42,246 - INFO - Prediction for idUser=7: {'idUser': '7', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:37:42,246 - INFO - 127.0.0.1 - - [05/May/2025 00:37:42] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:39:33,014 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:39:33,228 - INFO - Model trained successfully
+2025-05-05 00:39:33,228 - INFO - Received features for idUser=7: {'promotion_count': '5', 'avg_interval_minutes': '0.0000', 'total_points_spent': '1000'}
+2025-05-05 00:39:33,252 - INFO - Prediction for idUser=7: {'idUser': '7', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:39:33,253 - INFO - 127.0.0.1 - - [05/May/2025 00:39:33] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:39:35,391 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:39:35,591 - INFO - Model trained successfully
+2025-05-05 00:39:35,592 - INFO - Received features for idUser=6: {'promotion_count': '0', 'avg_interval_minutes': '9999.0000', 'total_points_spent': None}
+2025-05-05 00:39:35,614 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:39:35,615 - INFO - 127.0.0.1 - - [05/May/2025 00:39:35] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:42:22,240 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:42:22,519 - INFO - Model trained successfully
+2025-05-05 00:42:22,520 - INFO - Received features for idUser=6: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 00:42:22,548 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:42:22,549 - INFO - 127.0.0.1 - - [05/May/2025 00:42:22] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:42:26,559 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:42:26,834 - INFO - Model trained successfully
+2025-05-05 00:42:26,834 - INFO - Received features for idUser=6: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 00:42:26,868 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:42:26,869 - INFO - 127.0.0.1 - - [05/May/2025 00:42:26] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:42:29,419 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:42:29,698 - INFO - Model trained successfully
+2025-05-05 00:42:29,698 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 00:42:29,727 - INFO - Prediction for idUser=1: {'idUser': '1', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:42:29,728 - INFO - 127.0.0.1 - - [05/May/2025 00:42:29] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:52:00,345 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:52:00,551 - INFO - Model trained successfully
+2025-05-05 00:52:00,551 - INFO - Received features for idUser=6: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 00:52:00,575 - INFO - Prediction for idUser=6: {'idUser': '6', 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:52:00,576 - INFO - 127.0.0.1 - - [05/May/2025 00:52:00] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:56:19,648 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:56:19,852 - INFO - Model trained successfully
+2025-05-05 00:56:19,853 - INFO - Received features for idUser=6: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 00:56:19,879 - INFO - Prediction for idUser=6: {'idUser': 6, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:56:19,880 - INFO - 127.0.0.1 - - [05/May/2025 00:56:19] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:56:59,527 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:56:59,733 - INFO - Model trained successfully
+2025-05-05 00:56:59,734 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 00:56:59,757 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:56:59,757 - INFO - 127.0.0.1 - - [05/May/2025 00:56:59] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 00:57:10,372 - INFO - Data fetched for training: [{'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 00:57:10,583 - INFO - Model trained successfully
+2025-05-05 00:57:10,583 - INFO - Received features for idUser=4: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 00:57:10,612 - INFO - Prediction for idUser=4: {'idUser': 4, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 00:57:10,613 - INFO - 127.0.0.1 - - [05/May/2025 00:57:10] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:07:39,366 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:07:39,639 - INFO - Model trained successfully
+2025-05-05 01:07:39,640 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:07:39,669 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:07:39,670 - INFO - 127.0.0.1 - - [05/May/2025 01:07:39] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:07:43,593 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:07:43,838 - INFO - Model trained successfully
+2025-05-05 01:07:43,838 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:07:43,865 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:07:43,866 - INFO - 127.0.0.1 - - [05/May/2025 01:07:43] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:07:46,273 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:07:46,557 - INFO - Model trained successfully
+2025-05-05 01:07:46,557 - INFO - Received features for idUser=3: {'promotion_count': 1, 'avg_interval_minutes': 9999, 'total_points_spent': 200}
+2025-05-05 01:07:46,592 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:07:46,592 - INFO - 127.0.0.1 - - [05/May/2025 01:07:46] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:08:00,203 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:08:00,416 - INFO - Model trained successfully
+2025-05-05 01:08:00,416 - INFO - Received features for idUser=3: {'promotion_count': 1, 'avg_interval_minutes': 9999, 'total_points_spent': 200}
+2025-05-05 01:08:00,440 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:08:00,440 - INFO - 127.0.0.1 - - [05/May/2025 01:08:00] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:08:37,419 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:08:37,630 - INFO - Model trained successfully
+2025-05-05 01:08:37,630 - INFO - Received features for idUser=4: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:08:37,655 - INFO - Prediction for idUser=4: {'idUser': 4, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:08:37,655 - INFO - 127.0.0.1 - - [05/May/2025 01:08:37] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:08:51,430 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:08:51,646 - INFO - Model trained successfully
+2025-05-05 01:08:51,647 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:08:51,671 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:08:51,671 - INFO - 127.0.0.1 - - [05/May/2025 01:08:51] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:09:15,476 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:09:15,684 - INFO - Model trained successfully
+2025-05-05 01:09:15,684 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:09:15,707 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:09:15,708 - INFO - 127.0.0.1 - - [05/May/2025 01:09:15] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:09:25,735 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:09:25,943 - INFO - Model trained successfully
+2025-05-05 01:09:25,944 - INFO - Received features for idUser=3: {'promotion_count': 1, 'avg_interval_minutes': 9999, 'total_points_spent': 200}
+2025-05-05 01:09:25,967 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:09:25,967 - INFO - 127.0.0.1 - - [05/May/2025 01:09:25] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:09:32,368 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:09:32,585 - INFO - Model trained successfully
+2025-05-05 01:09:32,585 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:09:32,610 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:09:32,610 - INFO - 127.0.0.1 - - [05/May/2025 01:09:32] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:10:39,418 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:10:39,640 - INFO - Model trained successfully
+2025-05-05 01:10:39,640 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:10:39,664 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:10:39,665 - INFO - 127.0.0.1 - - [05/May/2025 01:10:39] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:10:45,933 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:10:46,146 - INFO - Model trained successfully
+2025-05-05 01:10:46,147 - INFO - Received features for idUser=4: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:10:46,168 - INFO - Prediction for idUser=4: {'idUser': 4, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:10:46,169 - INFO - 127.0.0.1 - - [05/May/2025 01:10:46] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:16:05,401 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:16:05,637 - INFO - Model trained successfully
+2025-05-05 01:16:05,637 - INFO - Received features for idUser=4: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:16:05,661 - INFO - Prediction for idUser=4: {'idUser': 4, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:16:05,662 - INFO - 127.0.0.1 - - [05/May/2025 01:16:05] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:16:09,197 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:16:09,457 - INFO - Model trained successfully
+2025-05-05 01:16:09,458 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:16:09,487 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:16:09,488 - INFO - 127.0.0.1 - - [05/May/2025 01:16:09] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:16:13,341 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 7, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:16:13,554 - INFO - Model trained successfully
+2025-05-05 01:16:13,555 - INFO - Received features for idUser=3: {'promotion_count': 1, 'avg_interval_minutes': 9999, 'total_points_spent': 200}
+2025-05-05 01:16:13,578 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': -1, 'anomaly_score': -0.0004920066263575107}
+2025-05-05 01:16:13,578 - INFO - 127.0.0.1 - - [05/May/2025 01:16:13] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:17:00,640 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:17:00,845 - INFO - Model trained successfully
+2025-05-05 01:17:00,846 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:17:00,872 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:17:00,873 - INFO - 127.0.0.1 - - [05/May/2025 01:17:00] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:17:10,958 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:17:11,197 - INFO - Model trained successfully
+2025-05-05 01:17:11,198 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:17:11,226 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:17:11,226 - INFO - 127.0.0.1 - - [05/May/2025 01:17:11] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:18:26,793 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:18:27,007 - INFO - Model trained successfully
+2025-05-05 01:18:27,008 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:18:27,031 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:18:27,032 - INFO - 127.0.0.1 - - [05/May/2025 01:18:27] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:19:24,887 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:19:25,100 - INFO - Model trained successfully
+2025-05-05 01:19:25,101 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:19:25,123 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:19:25,123 - INFO - 127.0.0.1 - - [05/May/2025 01:19:25] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:22:17,895 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:22:18,119 - INFO - Model trained successfully
+2025-05-05 01:22:18,120 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:22:18,142 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:22:18,142 - INFO - 127.0.0.1 - - [05/May/2025 01:22:18] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:22:27,524 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:22:27,731 - INFO - Model trained successfully
+2025-05-05 01:22:27,732 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:22:27,755 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:22:27,755 - INFO - 127.0.0.1 - - [05/May/2025 01:22:27] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:22:29,600 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:22:29,810 - INFO - Model trained successfully
+2025-05-05 01:22:29,810 - INFO - Received features for idUser=3: {'promotion_count': 1, 'avg_interval_minutes': 9999, 'total_points_spent': 200}
+2025-05-05 01:22:29,834 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:22:29,835 - INFO - 127.0.0.1 - - [05/May/2025 01:22:29] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:22:31,722 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:22:32,155 - INFO - Model trained successfully
+2025-05-05 01:22:32,155 - INFO - Received features for idUser=3: {'promotion_count': 2, 'avg_interval_minutes': 0, 'total_points_spent': 400}
+2025-05-05 01:22:32,178 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:22:32,179 - INFO - 127.0.0.1 - - [05/May/2025 01:22:32] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:22:34,964 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 3, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('600')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:22:35,172 - INFO - Model trained successfully
+2025-05-05 01:22:35,173 - INFO - Received features for idUser=3: {'promotion_count': 3, 'avg_interval_minutes': 0, 'total_points_spent': 600}
+2025-05-05 01:22:35,199 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:22:35,200 - INFO - 127.0.0.1 - - [05/May/2025 01:22:35] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:22:38,270 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 4, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('900')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:22:38,469 - INFO - Model trained successfully
+2025-05-05 01:22:38,469 - INFO - Received features for idUser=3: {'promotion_count': 4, 'avg_interval_minutes': 0, 'total_points_spent': 900}
+2025-05-05 01:22:38,491 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:22:38,491 - INFO - 127.0.0.1 - - [05/May/2025 01:22:38] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 01:24:08,767 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 01:24:08,972 - INFO - Model trained successfully
+2025-05-05 01:24:08,972 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 01:24:08,996 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 01:24:08,997 - INFO - 127.0.0.1 - - [05/May/2025 01:24:08] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 12:58:01,286 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 12:58:01,483 - INFO - Model trained successfully
+2025-05-05 12:58:01,484 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 12:58:01,505 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 12:58:01,507 - INFO - 127.0.0.1 - - [05/May/2025 12:58:01] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 15:42:59,942 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 15:43:00,120 - INFO - Model trained successfully
+2025-05-05 15:43:00,121 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 15:43:00,140 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 15:43:00,140 - INFO - 127.0.0.1 - - [05/May/2025 15:43:00] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 16:15:20,089 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 16:15:20,281 - INFO - Model trained successfully
+2025-05-05 16:15:20,282 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 16:15:20,309 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 16:15:20,309 - INFO - 127.0.0.1 - - [05/May/2025 16:15:20] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 16:15:56,564 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 16:15:56,800 - INFO - Model trained successfully
+2025-05-05 16:15:56,800 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 16:15:56,823 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 16:15:56,823 - INFO - 127.0.0.1 - - [05/May/2025 16:15:56] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 16:16:00,958 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 16:16:01,149 - INFO - Model trained successfully
+2025-05-05 16:16:01,149 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 16:16:01,176 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 16:16:01,176 - INFO - 127.0.0.1 - - [05/May/2025 16:16:01] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 16:16:03,588 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 16:16:03,784 - INFO - Model trained successfully
+2025-05-05 16:16:03,785 - INFO - Received features for idUser=3: {'promotion_count': 1, 'avg_interval_minutes': 9999, 'total_points_spent': 200}
+2025-05-05 16:16:03,803 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 16:16:03,804 - INFO - 127.0.0.1 - - [05/May/2025 16:16:03] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 16:16:06,125 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 16:16:06,240 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 16:16:06,464 - INFO - Model trained successfully
+2025-05-05 16:16:06,468 - INFO - Received features for idUser=3: {'promotion_count': 2, 'avg_interval_minutes': 0, 'total_points_spent': 400}
+2025-05-05 16:16:06,506 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 16:16:06,509 - INFO - 127.0.0.1 - - [05/May/2025 16:16:06] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 16:16:06,636 - INFO - Model trained successfully
+2025-05-05 16:16:06,637 - INFO - Received features for idUser=3: {'promotion_count': 2, 'avg_interval_minutes': 0, 'total_points_spent': 400}
+2025-05-05 16:16:06,665 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 16:16:06,666 - INFO - 127.0.0.1 - - [05/May/2025 16:16:06] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 16:16:09,474 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 4, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 16:16:09,695 - INFO - Model trained successfully
+2025-05-05 16:16:09,696 - INFO - Received features for idUser=3: {'promotion_count': 4, 'avg_interval_minutes': 0, 'total_points_spent': 1000}
+2025-05-05 16:16:09,715 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 16:16:09,716 - INFO - 127.0.0.1 - - [05/May/2025 16:16:09] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 16:16:59,668 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 16:16:59,843 - INFO - Model trained successfully
+2025-05-05 16:16:59,844 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 16:16:59,864 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 16:16:59,865 - INFO - 127.0.0.1 - - [05/May/2025 16:16:59] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 17:29:17,621 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 17:29:17,824 - INFO - Model trained successfully
+2025-05-05 17:29:17,825 - INFO - Received features for idUser=1: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 17:29:17,845 - INFO - Prediction for idUser=1: {'idUser': 1, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 17:29:17,846 - INFO - 127.0.0.1 - - [05/May/2025 17:29:17] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 17:35:39,663 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 17:35:39,859 - INFO - Model trained successfully
+2025-05-05 17:35:39,859 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 17:35:39,879 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 17:35:39,879 - INFO - 127.0.0.1 - - [05/May/2025 17:35:39] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 17:35:48,957 - INFO - Data fetched for training: [{'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 17:35:49,137 - INFO - Model trained successfully
+2025-05-05 17:35:49,137 - INFO - Received features for idUser=3: {'promotion_count': 0, 'avg_interval_minutes': 9999, 'total_points_spent': 0}
+2025-05-05 17:35:49,156 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 17:35:49,157 - INFO - 127.0.0.1 - - [05/May/2025 17:35:49] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 17:35:51,569 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 1, 'avg_interval_minutes': Decimal('9999.0000'), 'total_points_spent': Decimal('200')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 17:35:51,745 - INFO - Model trained successfully
+2025-05-05 17:35:51,745 - INFO - Received features for idUser=3: {'promotion_count': 1, 'avg_interval_minutes': 9999, 'total_points_spent': 200}
+2025-05-05 17:35:51,765 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 17:35:51,765 - INFO - 127.0.0.1 - - [05/May/2025 17:35:51] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 17:35:53,873 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 2, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('400')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 17:35:54,056 - INFO - Model trained successfully
+2025-05-05 17:35:54,057 - INFO - Received features for idUser=3: {'promotion_count': 2, 'avg_interval_minutes': 0, 'total_points_spent': 400}
+2025-05-05 17:35:54,078 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 17:35:54,078 - INFO - 127.0.0.1 - - [05/May/2025 17:35:54] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 17:35:56,563 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 3, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('700')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 17:35:56,754 - INFO - Model trained successfully
+2025-05-05 17:35:56,755 - INFO - Received features for idUser=3: {'promotion_count': 3, 'avg_interval_minutes': 0, 'total_points_spent': 700}
+2025-05-05 17:35:56,776 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 17:35:56,776 - INFO - 127.0.0.1 - - [05/May/2025 17:35:56] "POST /detect_anomaly HTTP/1.1" 200 -
+2025-05-05 17:35:59,187 - INFO - Data fetched for training: [{'idUser': 3, 'promotion_count': 4, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('850')}, {'idUser': 6, 'promotion_count': 5, 'avg_interval_minutes': Decimal('0.0000'), 'total_points_spent': Decimal('1000')}]
+2025-05-05 17:35:59,369 - INFO - Model trained successfully
+2025-05-05 17:35:59,369 - INFO - Received features for idUser=3: {'promotion_count': 4, 'avg_interval_minutes': 0, 'total_points_spent': 850}
+2025-05-05 17:35:59,387 - INFO - Prediction for idUser=3: {'idUser': 3, 'is_anomaly': 1, 'anomaly_score': 0.0}
+2025-05-05 17:35:59,388 - INFO - 127.0.0.1 - - [05/May/2025 17:35:59] "POST /detect_anomaly HTTP/1.1" 200 -

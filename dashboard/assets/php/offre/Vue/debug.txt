@@ -1,0 +1,687 @@
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 19
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 19
+)
+
+POST Data: Array
+(
+    [id_partenaire] => 1
+    [nbre_point] => 200
+    [description] => reduction de 20%
+    [date_debut] => 2025-04-25
+    [date_fin] => 2025-06-15
+    [type_offre] => réduction
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 19
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 19
+)
+
+POST Data: Array
+(
+    [id_partenaire] => 1
+    [nbre_point] => 200
+    [description] => reduction de 20%
+    [date_debut] => 2025-04-25
+    [date_fin] => 2025-06-15
+    [type_offre] => réduction
+)
+
+Server Date: 2025-04-26
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 19
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 19
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 19
+)
+
+POST Data: Array
+(
+    [id_partenaire] => 1
+    [nbre_point] => 200
+    [description] => reduction de 20%
+    [date_debut] => 2025-04-25
+    [date_fin] => 2025-06-15
+    [type_offre] => réduction
+)
+
+Server Date: 2025-04-26
+Timezone: Europe/Paris
+POST Data (Partenaire): Array
+(
+    [nom] => EXTRA
+    [secteur_activite] => acr
+    [contact_principal] => Michelle
+    [email] => amineelloumi67@gmail.com
+    [telephone] => 2015620111
+    [date_creation] => 2025-04-26
+    [statut] => actif
+)
+
+Server Date: 2025-04-26
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 19
+    [5] => 25
+)
+
+POST Data (Partenaire): Array
+(
+    [nom] => amine
+    [secteur_activite] => voiture
+    [contact_principal] => Amine 
+    [email] => amineelloumi8@gmail.com
+    [telephone] => 2071988654
+    [date_creation] => 2025-04-28
+    [statut] => actif
+)
+
+Server Date: 2025-04-28
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 19
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 19
+)
+
+POST Data: Array
+(
+    [id_partenaire] => 19
+    [nbre_point] => 200
+    [description] => reduction de 20%
+    [date_debut] => 2025-04-28
+    [date_fin] => 2025-06-15
+    [type_offre] => réduction
+)
+
+Server Date: 2025-04-28
+Timezone: Europe/Paris
+POST Data (Partenaire): Array
+(
+    [nom] => EXTRA
+    [secteur_activite] => voiture
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumi678@gmail.com
+    [telephone] => 2015620111
+    [date_creation] => 2025-05-04
+    [statut] => actif
+)
+
+Server Date: 2025-05-04
+Valid Partner IDs: Array
+(
+    [0] => 1
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+)
+
+POST Data: Array
+(
+    [id_partenaire] => 1
+    [nbre_point] => 200
+    [description] => reduction de 20%
+    [date_debut] => 2025-05-04
+    [date_fin] => 2025-06-15
+    [type_offre] => réduction
+)
+
+Server Date: 2025-05-04
+Timezone: Europe/Paris
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 5
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 5
+    [5] => 10
+    [6] => 13
+    [7] => 14
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 5
+    [5] => 10
+    [6] => 13
+    [7] => 14
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 5
+    [5] => 10
+    [6] => 13
+    [7] => 14
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 5
+    [5] => 10
+    [6] => 13
+    [7] => 14
+)
+
+Erreur ajout partenaire : La date de création doit être la date du jour (2025-05-10).
+Erreur ajout partenaire : La date de création doit être la date du jour (2025-05-10).
+POST Data (Partenaire): Array
+(
+    [nom] => BeautyWorld
+    [secteur_activite] => voiture
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumi4@gmail.com
+    [telephone] => 534532477884
+    [date_creation] => 2025-05-13
+    [statut] => actif
+)
+
+Server Date: 2025-05-10
+POST Data (Partenaire): Array
+(
+    [nom] => JARIR
+    [secteur_activite] => voiture
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumi4@gmail.com
+    [telephone] => 53453777774544
+    [date_creation] => 2025-05-09
+    [statut] => actif
+)
+
+Server Date: 2025-05-10
+Erreur ajout partenaire : La date de création doit être la date du jour (2025-05-10).
+Server Timezone: Europe/Paris
+Server Date: 2025-05-10
+Server Timezone: Europe/Paris
+Server Date: 2025-05-10
+POST Data (Partenaire): Array
+(
+    [nom] => amine
+    [secteur_activite] => voiture
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumi2@gmail.com
+    [telephone] => 534532444534544
+    [date_creation] => 2025-05-09
+    [statut] => actif
+)
+
+Submitted date_creation: 2025-05-09
+Erreur ajout partenaire : La date de création doit être la date du jour (2025-05-10).
+Server Timezone: Europe/Paris
+Server Date: 2025-05-10
+Server Timezone: Europe/Paris
+Server Date: 2025-05-10
+POST Data (Partenaire): Array
+(
+    [nom] => ddgdfg
+    [secteur_activite] => voiture
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumi2@gmail.com
+    [telephone] => 2345678944
+    [date_creation] => 2025-05-09
+    [statut] => actif
+)
+
+Submitted date_creation: 2025-05-09
+Erreur ajout partenaire : La date de création doit être la date du jour (2025-05-10).
+Server Timezone: Africa/Tunis
+Server Date: 2025-05-10
+Server Timezone: Africa/Tunis
+Server Date: 2025-05-10
+POST Data (Partenaire): Array
+(
+    [nom] => EXTRA
+    [secteur_activite] => voiture
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumi2@gmail.com
+    [telephone] => 5345334444544
+    [date_creation] => 2025-05-09
+    [statut] => actif
+)
+
+Submitted date_creation: 2025-05-09
+Erreur ajout partenaire : La date de création doit être la date du jour (2025-05-10).
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 5
+    [5] => 10
+    [6] => 13
+    [7] => 14
+    [8] => 101
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+    [4] => 5
+    [5] => 10
+    [6] => 13
+    [7] => 14
+    [8] => 101
+)
+
+POST Data: Array
+(
+    [id_partenaire] => 1
+    [nbre_point] => 200
+    [description] => reduction de10
+    [date_debut] => 2025-05-09
+    [date_fin] => 2025-06-01
+    [type_offre] => réduction
+)
+
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Timezone: Africa/Tunis
+Server Date: 2025-05-10
+Server Timezone: Africa/Tunis
+Server Date: 2025-05-10
+POST Data (Partenaire): Array
+(
+    [nom] => EXTRAss
+    [secteur_activite] => voiture
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumi6@gmail.com
+    [telephone] => 5344453245345
+    [date_creation] => 2025-05-09
+    [statut] => actif
+)
+
+Submitted date_creation: 2025-05-09
+Date creation validation failed: Submitted 2025-05-09, Expected 2025-05-10
+Erreur ajout partenaire : La date de création doit être la date du jour (2025-05-10).
+Server Timezone: Africa/Tunis
+Server Date: 2025-05-10
+POST Data (Partenaire): Array
+(
+    [nom] => EXTRAss
+    [secteur_activite] => voiture
+    [contact_principal] => asdasdasdsd
+    [email] => amineelloumi2ss34@gmail.com
+    [telephone] => 201562011144
+    [date_creation] => 2025-05-09
+    [statut] => actif
+)
+
+Submitted date_creation: 2025-05-09
+Date creation validation failed: Submitted 2025-05-09, Expected 2025-05-10
+Erreur ajout partenaire : La date de création doit être la date du jour (2025-05-10).
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+POST Data (Partenaire): Array
+(
+    [nom] => EXTRAs
+    [secteur_activite] => cyber center of drive
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumi34@gmail.com
+    [telephone] => 5345324534574
+    [date_creation] => 2025-05-10
+    [statut] => actif
+)
+
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+POST Data (Partenaire): Array
+(
+    [nom] => EXTRAss
+    [secteur_activite] => voiture
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumisdsd234@gmail.com
+    [telephone] => 2015620111444
+    [date_creation] => 2025-05-10
+    [statut] => actif
+)
+
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+POST Data (Partenaire): Array
+(
+    [nom] => EXTRAss
+    [secteur_activite] => voiture
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumisdsd234@gmail.com
+    [telephone] => 2015620111444
+    [date_creation] => 2025-05-10
+    [statut] => actif
+)
+
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+POST Data (Partenaire): Array
+(
+    [nom] => aminedfg
+    [secteur_activite] => cyber center of drive
+    [contact_principal] => Sonia Mhiri
+    [email] => amineelloumi6ffdg78@gmail.com
+    [telephone] => 20156204444
+    [date_creation] => 2025-05-10
+    [statut] => actif
+)
+
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+POST Data (Partenaire): Array
+(
+    [nom] => fghxfgh
+    [secteur_activite] => hfghfghfgh
+    [contact_principal] => fghxfhxfghfxgh
+    [email] => amineellfhfghfghfoumi678@gmail.com
+    [telephone] => 20156201113785
+    [date_creation] => 2025-05-10
+    [statut] => actif
+)
+
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+POST Data (Partenaire): Array
+(
+    [nom] => EXTRAaqa
+    [secteur_activite] => sasdassadd
+    [contact_principal] => asdgddsfsdf
+    [email] => amineellouasdsdgsdfsdfmi678@gmail.com
+    [telephone] => 2345678977475
+    [date_creation] => 2025-05-10
+    [statut] => actif
+)
+
+FILES Data (Logo): Array
+(
+    [logo] => Array
+        (
+            [name] => —Pngtree—fuego png_6502195.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\php9CD.tmp
+            [error] => 0
+            [size] => 58269
+        )
+
+)
+
+Logo Upload Attempt:
+- File: —Pngtree—fuego png_6502195.png
+- Type: image/png
+- Size: 58269
+- Temp: C:\xampp\tmp\php9CD.tmp
+- Target: C:/xampp/htdocs/Atelier 2A23/uploads/logos/logo_681ea26413c60.png
+- DB Path: uploads/logos/logo_681ea26413c60.png
+Logo uploaded successfully: C:/xampp/htdocs/Atelier 2A23/uploads/logos/logo_681ea26413c60.png
+Stored in DB as: uploads/logos/logo_681ea26413c60.png
+Valid Partner IDs: Array
+(
+    [0] => 2
+    [1] => 3
+    [2] => 4
+    [3] => 5
+    [4] => 10
+    [5] => 13
+    [6] => 14
+    [7] => 101
+    [8] => 102
+    [9] => 103
+    [10] => 105
+    [11] => 106
+    [12] => 107
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 2
+    [1] => 3
+    [2] => 4
+    [3] => 5
+    [4] => 10
+    [5] => 13
+    [6] => 14
+    [7] => 101
+    [8] => 102
+    [9] => 103
+    [10] => 105
+    [11] => 106
+    [12] => 107
+)
+
+POST Data: Array
+(
+    [id_partenaire] => 3
+    [nbre_point] => 3000
+    [description] => qsdqdqsdsqdqs
+    [date_debut] => 2025-05-10
+    [date_fin] => 2025-08-21
+    [type_offre] => offre spéciale
+)
+
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Valid Partner IDs: Array
+(
+    [0] => 2
+    [1] => 3
+    [2] => 4
+    [3] => 5
+    [4] => 10
+    [5] => 13
+    [6] => 14
+    [7] => 101
+    [8] => 102
+    [9] => 103
+    [10] => 105
+    [11] => 106
+    [12] => 107
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 2
+    [1] => 3
+    [2] => 4
+    [3] => 5
+    [4] => 10
+    [5] => 13
+    [6] => 14
+    [7] => 101
+    [8] => 102
+    [9] => 103
+    [10] => 105
+    [11] => 106
+    [12] => 107
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 2
+    [1] => 3
+    [2] => 4
+    [3] => 5
+    [4] => 10
+    [5] => 13
+    [6] => 14
+    [7] => 101
+    [8] => 102
+    [9] => 103
+    [10] => 105
+    [11] => 106
+    [12] => 107
+)
+
+POST Data: Array
+(
+    [id_partenaire] => 4
+    [nbre_point] => 3000
+    [description] => qsdqsdqsdsqdsqd
+    [date_debut] => 2025-05-10
+    [date_fin] => 2025-08-21
+    [type_offre] => réduction
+)
+
+Server Date: 2025-05-10
+Timezone: Europe/Paris
+Valid Partner IDs: Array
+(
+    [0] => 2
+    [1] => 3
+    [2] => 4
+    [3] => 5
+    [4] => 10
+    [5] => 13
+    [6] => 14
+    [7] => 101
+    [8] => 102
+    [9] => 103
+    [10] => 105
+    [11] => 106
+    [12] => 107
+)
+
+Valid Partner IDs: Array
+(
+    [0] => 2
+    [1] => 3
+    [2] => 4
+    [3] => 5
+    [4] => 10
+    [5] => 13
+    [6] => 14
+    [7] => 101
+    [8] => 102
+    [9] => 103
+    [10] => 105
+    [11] => 106
+    [12] => 107
+)
+
+POST Data: Array
+(
+    [id_partenaire] => 4
+    [nbre_point] => 3000
+    [description] => qsdqdqsdqsdsqd
+    [date_debut] => 2025-05-10
+    [date_fin] => 2025-08-21
+    [type_offre] => offre spéciale
+)
+
+Server Date: 2025-05-10
+Timezone: Europe/Paris

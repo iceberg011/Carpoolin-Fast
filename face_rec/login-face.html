@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Login</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        #video { border: 3px solid #ddd; border-radius: 5px; }
+        button { 
+            padding: 10px 20px; 
+            background: #4285f4; 
+            color: white; 
+            border: none; 
+            border-radius: 5px; 
+            cursor: pointer;
+            font-size: 16px;
+            margin: 20px;
+        }
+        #error { color: red; margin: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+<h2>Face Login</h2>
+
+<video id="video" width="640" height="480" autoplay></video><br>
+<button onclick="capture()">Login</button><br><br>
+<canvas id="canvas" width="640" height="480" style="display:none;"></canvas>
+
+<div id="error"></div>
+
+<form id="loginForm" method="POST" action="login-face.php">
+    <input type="hidden" name="image" id="imageData">
+</form>
+
+<script>
+    const video = document.getElementById('video');
+    const canvas = document.getElementById('canvas');
+    const imageData = document.getElementById('imageData');
+    const errorDiv = document.getElementById('error');
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const error = urlParams.get('error');
+    if (error) {
+        errorDiv.innerText = error;
+    }
+
+    navigator.mediaDevices.getUserMedia({ 
+        video: { 
+            width: 640, 
+            height: 480,
+            facingMode: 'user' 
+        } 
+    })
+    .then(stream => { 
+        video.srcObject = stream;
+        video.play();
+    })
+    .catch(err => {
+        console.error("Webcam error:", err);
+        errorDiv.innerText = "Failed to access webcam: " + err.message;
+    });
+
+    function capture() {
+        const context = canvas.getContext('2d');
+        context.drawImage(video, 0, 0, 640, 480);
+        
+        // Capture with higher quality JPEG
+        const quality = 0.9;
+        imageData.value = canvas.toDataURL('image/jpeg', quality);
+        
+        if (!imageData.value.startsWith('data:image/jpeg;base64,')) {
+            errorDiv.innerText = "Failed to capture image from webcam!";
+            return;
+        }
+        
+        // Verify minimum image quality
+        if (imageData.value.length < 15000) {
+            errorDiv.innerText = "Image quality too low - please ensure good lighting!";
+            return;
+        }
+        
+        console.log("Captured image (first 50 chars):", imageData.value.substring(0, 50));
+        document.getElementById("loginForm").submit();
+    }
+</script>
+</body>
+</html>

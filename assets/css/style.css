@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f8f9fc;
+  color: #111827;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background-color: white;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.sidebar-header img {
+  width: 100px;
+  margin-bottom: 30px;
+}
+.nav-list {
+  list-style: none;
+}
+.nav-list li {
+  margin-bottom: 15px;
+}
+.nav-list a {
+  text-decoration: none;
+  color: #374151;
+  font-size: 16px;
+  padding: 10px;
+  border-radius: 8px;
+  display: block;
+  transition: background 0.3s ease;
+}
+.nav-list a:hover,
+.nav-list a.active {
+  background-color: #f3f4f6;
+  font-weight: 500;
+}
+
+/* User Box at Bottom */
+.go-pro {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Main Content */
+.main-content {
+  flex-grow: 1;
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+}
+.iframe-wrapper {
+  width: 100%;
+  height: 100vh;
+}
+.iframe-container {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+.hidden {
+  display: none;
+}
